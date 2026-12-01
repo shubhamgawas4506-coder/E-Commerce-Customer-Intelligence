@@ -445,7 +445,7 @@ Developed as part of a Data Science Internship at Genius AI and Software Solutio
 
 ## Live Application
 
-[![Launch Application](https://img.shields.io/badge/Launch-E--Sales%20Intelligence-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](YOUR_STREAMLIT_URL)
+[![Launch Application](https://img.shields.io/badge/Launch-E--Sales%20Intelligence-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)](https://e-commerce-customer-intelligence-fpgsxrgklsltqyidryzsnv.streamlit.app/)
 
 Explore customer purchase predictions, intelligent customer targeting,
 and business insights through the interactive Streamlit application.
