@@ -1,0 +1,51 @@
+Category,Artifact,Exists,Size (MB),Status
+Notebook,Ecommerce_Intelligence.ipynb,True,4.1579,PASSED
+Dataset Audit,reports/audit/dataset_audit.json,True,0.0376,PASSED
+Dataset Audit,reports/audit/dataset_summary.csv,True,0.0004,PASSED
+Processed Data,data/processed/cosmetics_events.parquet,True,602.3375,PASSED
+Processed Data,data/processed/retail_events.parquet,True,29.1219,PASSED
+Processed Data,data/processed/retail_properties.parquet,True,221.0915,PASSED
+Processed Data,data/processed/retail_categories.parquet,True,0.0063,PASSED
+Feature Engineering,data/processed/features/cosmetics_ml_features.parquet,True,26.869,PASSED
+Feature Engineering,data/processed/features/retail_ml_features.parquet,True,11.3969,PASSED
+Feature Engineering,data/processed/features/cosmetics_training.parquet,True,3.1009,PASSED
+Feature Engineering,data/processed/features/retail_training.parquet,True,0.1941,PASSED
+Final Models,models/final/cosmetics_purchase_propensity.joblib,True,5.2799,PASSED
+Final Models,models/final/retail_purchase_propensity.joblib,True,0.0437,PASSED
+Model Evaluation,reports/model_training_results.csv,True,0.0008,PASSED
+Model Evaluation,reports/model_validation_results.csv,True,0.0017,PASSED
+Model Evaluation,reports/hyperparameter_tuning.csv,True,0.0006,PASSED
+Model Evaluation,reports/calibration_results.csv,True,0.0004,PASSED
+Model Evaluation,reports/threshold_optimization.csv,True,0.0004,PASSED
+Model Evaluation,reports/final_test_results.csv,True,0.001,PASSED
+Model Evaluation,reports/final_model_exports.csv,True,0.0003,PASSED
+Inference,src/inference/engine.py,True,0.0067,PASSED
+Inference,artifacts/inference/individual_predictions.csv,True,0.0005,PASSED
+Inference,artifacts/inference/batch_prediction_summary.csv,True,0.0003,PASSED
+Inference,artifacts/inference/customer_segmentation_summary.csv,True,0.0009,PASSED
+Inference,artifacts/inference/inference_verification.csv,True,0.0007,PASSED
+Deployment,app.py,True,0.0252,PASSED
+Deployment,requirements.txt,True,0.0002,PASSED
+Deployment,.streamlit/config.toml,True,0.0002,PASSED
+Deployment,artifacts/deployment_data/cosmetics_prediction_data.parquet,True,4.337,PASSED
+Deployment,artifacts/deployment_data/retail_prediction_data.parquet,True,1.5533,PASSED
+Deployment,reports/deployment/deployment_summary.json,True,0.001,PASSED
+Deployment,reports/deployment/functional_testing_results.csv,True,0.0008,PASSED
+Deployment,reports/deployment/automated_prediction_testing.csv,True,0.0009,PASSED
+Model Monitoring,reports/monitoring/feature_drift_results.csv,True,0.0024,PASSED
+Model Monitoring,reports/monitoring/feature_drift_summary.csv,True,0.0001,PASSED
+Model Monitoring,reports/monitoring/prediction_drift_results.csv,True,0.0006,PASSED
+Model Monitoring,reports/monitoring/model_performance_monitoring.csv,True,0.0016,PASSED
+Model Monitoring,reports/monitoring/model_performance_changes.csv,True,0.0023,PASSED
+Model Monitoring,reports/monitoring/model_monitoring_alerts.csv,True,0.0002,PASSED
+Model Monitoring,reports/monitoring/model_maintenance_strategy.csv,False,0.0,FAILED
+Model Monitoring,reports/monitoring/model_maintenance_lifecycle.html,True,4.6047,PASSED
+Business Intelligence,reports/business/executive_business_summary.csv,True,0.0006,PASSED
+Business Intelligence,reports/business/key_business_findings.csv,True,0.0009,PASSED
+Business Intelligence,reports/business/business_recommendations.csv,True,0.0018,PASSED
+Business Intelligence,reports/business/customer_targeting_strategy.html,True,4.6042,PASSED
+Business Intelligence,reports/business/business_impact_simulator.html,True,4.6228,PASSED
+Business Intelligence,reports/business/business_targeting_simulation.csv,True,0.0253,PASSED
+Business Intelligence,reports/business/b2b_implementation_roadmap.csv,True,0.0005,PASSED
+Documentation,README.md,True,0.0001,PASSED
+Documentation,.gitignore,True,0.0002,PASSED

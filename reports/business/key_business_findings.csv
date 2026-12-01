@@ -1,0 +1,9 @@
+Finding,Cosmetics Shop,Retailrocket,Business Interpretation
+Customer Conversion,6.74%,0.83%,Customer conversion behaviour varies across e-commerce environments.
+Test Purchase Rate,1.2480%,0.1314%,Purchase outcomes are rare and require targeted predictive modelling.
+Average Precision,0.093289,0.252321,Models identify positive outcomes more effectively than prevalence-based baselines.
+ROC-AUC,0.869145,0.890490,Both models demonstrate useful customer ranking capability.
+Top 5% Purchase Capture,38.04%,64.86%,A small prioritized population contains a substantial share of positive outcomes.
+Targeting Lift,7.6083x,12.9723x,Model-based targeting outperforms expected random selection.
+Prediction PSI,0.000854,0.002652,Historical prediction distributions remain stable under PSI criteria.
+Relative AP Change,+0.19%,-14.72%,Performance must be monitored independently of distribution stability.

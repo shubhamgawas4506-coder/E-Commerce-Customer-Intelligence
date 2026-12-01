@@ -1,0 +1,6 @@
+Phase,Stage,Deliverable,Success Criteria,Status
+1,Business Data Integration,Validated account-level dataset,Data quality and coverage,Proposed
+2,B2B Feature Engineering,Procurement-specific features,Point-in-time feature validity,Proposed
+3,Model Adaptation,B2B-trained propensity model,Independent temporal evaluation,Proposed
+4,Controlled Business Pilot,Sales targeting experiment,Incremental business impact,Proposed
+5,Production Integration,Monitored prediction workflow,Reliability and business effectiveness,Proposed

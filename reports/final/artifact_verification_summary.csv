@@ -1,0 +1,12 @@
+Category,PASSED,FAILED,Total
+Business Intelligence,7,0,7
+Dataset Audit,2,0,2
+Deployment,8,0,8
+Documentation,2,0,2
+Feature Engineering,4,0,4
+Final Models,2,0,2
+Inference,5,0,5
+Model Evaluation,7,0,7
+Model Monitoring,7,1,8
+Notebook,1,0,1
+Processed Data,4,0,4

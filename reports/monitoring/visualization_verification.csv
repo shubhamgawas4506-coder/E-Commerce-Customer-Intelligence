@@ -1,0 +1,7 @@
+Visualization,File Exists,Size (MB),Status
+01_comparative_feature_drift.html,True,4.607,PASSED
+02_feature_drift_heatmap.html,True,4.605,PASSED
+03_dataset_stability.html,True,4.605,PASSED
+04_feature_drift_radar.html,True,4.605,PASSED
+05_customer_behaviour_changes.html,True,4.607,PASSED
+06_drift_threshold_monitoring.html,True,4.607,PASSED

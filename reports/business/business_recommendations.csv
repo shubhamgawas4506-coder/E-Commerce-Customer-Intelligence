@@ -1,0 +1,9 @@
+Recommendation,Business Action,Supporting Evidence,Business KPI,Priority
+High-Propensity Customer Targeting,Prioritize the highest-scoring eligible customers for relevant sales engagement.,Top 5% captured 38.04% and 64.86% of positive test outcomes.,"Conversion rate, precision at targeting capacity",High
+Customer Engagement Prioritization,Use propensity rankings to prioritize sales team follow-ups.,Historical targeting lift of 7.61x and 12.97x.,"Qualified leads, sales team productivity",High
+Cart-Based Follow-Up,Evaluate relevant reminders for customers with recent cart activity.,Cart activity and cart-to-view ratio were important predictive features.,"Cart recovery rate, incremental conversion",High
+Customer Segmentation,Group eligible customers into propensity segments and tailor engagement strategies.,Four relative propensity segments were implemented.,"Segment conversion rate, engagement rate",High
+Customer Reactivation,Evaluate re-engagement campaigns using interaction recency and customer history.,Interaction recency was identified as a useful predictive signal.,"Reactivation rate, repeat purchase rate",Medium
+Marketing Resource Optimization,Allocate campaign capacity using model rankings and controlled experiments.,Cumulative gains and lift analysis demonstrated targeting potential.,"Incremental profit, campaign ROI",High
+Continuous Model Monitoring,"Monitor data quality, prediction stability, calibration and predictive performance.",Retailrocket AP declined by 14.72% despite stable feature distributions.,"Average Precision, Brier Score, targeting lift",High
+B2B-Specific Feature Integration,"Incorporate account-level transactions, bulk orders, purchase cycles and RFQ activity.",Current public datasets do not contain complete B2B procurement information.,"Account conversion, repeat order rate",High
