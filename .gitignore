@@ -1,0 +1,29 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+jupyter/
+
+# Large datasets
+data/
+
+# Temporary files
+cache/
+temp/
+logs/
+backups/
+
+# Database files
+*.duckdb
+*.duckdb.wal
+
+# Secrets
+.env
+.env.*
+.streamlit/secrets.toml
+
